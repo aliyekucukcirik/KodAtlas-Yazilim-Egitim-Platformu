@@ -1,0 +1,34 @@
+{
+  "name": "kodatlas-yazilim-egitim-platformu",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "KodAtlas — Full-Stack (React + Node.js Express REST API + SQLite) Yazılım Dünyası İnteraktif Eğitim Külliyatı",
+  "scripts": {
+    "server": "node server/index.mjs",
+    "dev:web": "vite",
+    "dev": "concurrently -n API,WEB -c blue,green \"node server/index.mjs\" \"vite\"",
+    "build": "vite build",
+    "start": "node server/index.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "concurrently": "^9.1.2",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.1",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vite-plugin-singlefile": "^2.1.0"
+  }
+}

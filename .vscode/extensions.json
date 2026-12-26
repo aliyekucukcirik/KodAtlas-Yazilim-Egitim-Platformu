@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "bradlc.vscode-tailwindcss",
+    "Dart-Code.flutter",
+    "Dart-Code.dart-code",
+    "qwtel.sqlite-viewer"
+  ]
+}
